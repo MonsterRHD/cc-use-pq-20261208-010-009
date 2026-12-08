@@ -8,7 +8,8 @@
     "test": "node --test --test-concurrency=1 tests/*.test.js",
     "build": "node festival.js build",
     "start": "node festival.js serve",
-    "acceptance": "node festival.js accept"
+    "acceptance": "node festival.js accept",
+    "verify:subs": "node festival.js subscriptions"
   },
   "dependencies": {"playwright-core": "1.56.0", "rollup": "3.29.5"}
 }

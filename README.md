@@ -4,7 +4,15 @@
 
 ## 运行
 
-依赖锁定 Node.js 22.23.4、Rollup 3.29.5、Playwright Core 1.56.0 和环境中的 Chromium 1194。运行 `npm run build`，再执行 `npm start`。进程显示本地监听地址，附加 /desk 可进入场务页面。普通观众的首屏仅加载日程应用，打开计划或场务窗口时分别加载相应代码。合并模式可用 `node festival.js build --mode full` 构建，发布目录只允许重复生成相同内容。
+依赖锁定 Node.js 22.23.4、Rollup 3.29.5、Playwright Core 1.56.0 和环境中的 Chromium 1194。运行 `npm run build`，再执行 `npm start`。进程显示本地监听地址，附加 /desk 可进入场务页面。普通观众的首屏仅加载日程应用，打开计划、日历订阅或场务窗口时分别加载相应代码。合并模式可用 `node festival.js build --mode full` 构建，发布目录只允许重复生成相同内容。
+
+## 日历订阅
+
+观众可在“日历订阅”中把一组已选场次创建为本地订阅组，每组获得固定地址 `/api/subscriptions/<32位id>/ics`（页面按钮可复制或直接在浏览器打开）。地址由服务端持有，修改组内勾选或无台阶选项走 `PATCH /api/subscriptions/<id>`，地址与组 id 不变；日历客户端按地址轮询即可，网页关闭或刷新不影响更新，本机用 localStorage 保存组 id，重开页面可恢复核对。两组订阅是独立记录，调整一组的选择不会改变另一组的内容与 ETag。
+
+订阅文件跟随场次身份：改期或换馆只更新同一 `UID`（`2026-11-22.<场次id>@festival.local`）的时间、场馆与 `SEQUENCE`；场务取消的场次仍以同 UID 的 `VEVENT` + `STATUS:CANCELLED` 和取消缘由下发，不会从新文件中省掉而留下旧提醒；观众主动移出本组的场次以 `STATUS:CANCELLED` + `X-FESTIVAL-WITHDRAWN:user-removed` 墓碑撤回，页面在“你已移出本订阅”区与“赛事取消”徽章之间区分两类变化。步行冲突使计划暂时不可行时，订阅仍输出全部所选场次的真实新时间/场馆并在 `X-FESTIVAL-PLAN-POSSIBLE` 与核对视图中标注冲突；一次性 `POST /api/calendar` 导出保持原规则（版本过期 409、不可行 422、可行才下载）。订阅响应带 sha256 ETag 与 `Cache-Control: no-cache`，刷新携带 `If-None-Match` 且内容未变时返回 304 空体，不重复传输完整日历。
+
+`npm run verify:subs`（`node festival.js subscriptions --output reports`）用真实 Chromium 完成两组订阅的创建、页面核对与更新：A 组覆盖改期并换馆但仍可赶到，B 组覆盖改期步行冲突伴随场次取消，随后演示 A 组移出场次不影响 B 组、关闭观众页后服务端变更仍被日历客户端取到、重开与刷新恢复状态。记录保存在 `reports/subscriptions-<时间戳>/`，含 `record.json`（断言、页面变更、17 次刷新的状态/字节/耗时/等待、服务端请求）、`记录.md` 与各阶段真实 ICS 原文。
 
 `npm test` 运行领域、HTTP、实时连接、构建和浏览器测试。`npm run acceptance` 在固定终端、CPU、网络上，测只看交流展、选择观赛计划以及场务改期影响已打开个人计划。采集入口和功能按阶段的真实传输、加载耗时、长任务及改期传播，比较同一工况下两套实际产物。传播时间从开始场务操作至另一浏览器的计划出现新结果。浏览器导航传输计入首屏；进行中的实时连接单独记录连接与送达计数。
 

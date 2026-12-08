@@ -1,0 +1,63 @@
+赛程台发布结果
+预算通过
+
+full 87d305486a6a9582ff82ccd1f5b81c3e575d4742a818a87c4bae6a661dbc9f77
+  PASS initialGzip 10384.00 / 14000
+  PASS allGzip 10384.00 / 32000
+show-only Chromium 141.0.7390.37
+  PASS homeMs 351.00 / 5000
+  PASS homeBytes 16888.00 / 120000
+  PASS blockingMs 0.00 / 500
+personal-plan Chromium 141.0.7390.37
+  PASS homeMs 68.90 / 5000
+  PASS homeBytes 13570.00 / 120000
+  PASS planMs 0.50 / 2500
+  PASS blockingMs 0.00 / 500
+live-announcement Chromium 141.0.7390.37
+  PASS homeMs 138.50 / 5000
+  PASS homeBytes 13570.00 / 120000
+  PASS planMs 0.80 / 2500
+  PASS blockingMs 0.00 / 500
+  PASS dispatchMs 1.40 / 2500
+  PASS propagationMs 187.09 / 7000
+
+split cdff8d9da1e7c91c85e45ae3216e255ca8d9c5ae78c23f785685b76e31b6c98b
+  PASS initialGzip 4639.00 / 14000
+  PASS allGzip 12554.00 / 32000
+show-only Chromium 141.0.7390.37
+  PASS homeMs 344.90 / 5000
+  PASS homeBytes 11996.00 / 120000
+  PASS blockingMs 0.00 / 500
+personal-plan Chromium 141.0.7390.37
+  PASS homeMs 69.90 / 5000
+  PASS homeBytes 8678.00 / 120000
+  PASS planMs 22.70 / 2500
+  PASS blockingMs 0.00 / 500
+live-announcement Chromium 141.0.7390.37
+  PASS homeMs 134.00 / 5000
+  PASS homeBytes 8678.00 / 120000
+  PASS planMs 42.60 / 2500
+  PASS blockingMs 0.00 / 500
+  PASS dispatchMs 41.80 / 2500
+  PASS propagationMs 232.63 / 7000
+
+候选首屏 gzip 差值 -5745 字节
+show-only
+  homeMs -6.10
+  homeBytes -4892.00
+  blockingMs 0.00
+personal-plan
+  homeMs 1.00
+  homeBytes -4892.00
+  planMs 22.20
+  planBytes 1727.00
+  blockingMs 0.00
+live-announcement
+  homeMs -4.50
+  homeBytes -4892.00
+  planMs 41.80
+  planBytes 1727.00
+  blockingMs 0.00
+  dispatchMs 40.40
+  dispatchBytes 1147.00
+  propagationMs 45.54

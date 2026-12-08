@@ -77,13 +77,15 @@ function closeTool() {
 async function openTool(name) {
   closeTool();
   const token = generation;
-  const origin = controls.querySelector(name === 'plan' ? '#plan-open' : '#dispatch-open');
+  const origin = controls.querySelector('#' + name + '-open');
   tool.dataset.feature = 'loading';
   tool.hidden = false;
   tool.replaceChildren(node('p','正在加载功能',{role:'status'}));
   performance.mark(name + '-begin');
   try {
-    const feature = name === 'plan' ? await import('./planner.js') : await import('./dispatch.js');
+    const feature = name === 'plan' ? await import('./planner.js')
+      : name === 'dispatch' ? await import('./dispatch.js')
+      : await import('./subscriptions.js');
     if (token !== generation) return;
     const close = button('关闭','tool-close');
     close.addEventListener('click',() => {
@@ -131,6 +133,9 @@ async function boot() {
     const plan = button('我的计划','plan-open');
     plan.addEventListener('click',() => openTool('plan'));
     controls.append(plan);
+    const subscriptions = button('日历订阅','subscriptions-open');
+    subscriptions.addEventListener('click',() => openTool('subscriptions'));
+    controls.append(subscriptions);
     if (document.body.dataset.desk === 'true') {
       const dispatch = button('发布变更','dispatch-open');
       dispatch.addEventListener('click',() => openTool('dispatch'));

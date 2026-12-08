@@ -2,12 +2,12 @@ import {arrange} from './itinerary.js';
 import {day,findStage} from './program.js';
 import {ScheduleError} from './board.js';
 
-function escapeText(value) {
+export function escapeText(value) {
   return String(value).replaceAll('\\','\\\\').replace(/\r?\n/g,'\\n')
     .replaceAll(',','\\,').replaceAll(';','\\;');
 }
 
-function isoInstant(minutes) {
+export function isoInstant(minutes) {
   const date = new Date(Date.parse(day + 'T00:00:00+08:00') + minutes * 60_000);
   return date.toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
 }

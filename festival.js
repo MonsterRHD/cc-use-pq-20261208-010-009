@@ -5,6 +5,7 @@ import {startVenue} from './schedule/http.js';
 import {examine} from './checks/examine.js';
 import {defaults} from './checks/scenarios.js';
 import {headline,validateReport} from './checks/report.js';
+import {runSubscriptionVerification} from './checks/subscriptionVerify.js';
 
 const {positionals,values} = parseArgs({allowPositionals:true,options:{
   mode:{type:'string'},output:{type:'string'},directory:{type:'string'},config:{type:'string'},
@@ -36,6 +37,15 @@ async function main() {
     validateReport(report);
     console.log(headline(report));
     if (!report.pass) process.exitCode = 2;
+  } else if (command === 'subscriptions') {
+    const result = await runSubscriptionVerification({output:values.output ?? 'reports'});
+    console.log('订阅两组核验：' + (result.record.pass ? '全部断言通过' : '存在失败'));
+    console.log('记录目录：' + result.directory);
+    console.log('刷新 ' + result.record.calendar.summary.refreshes +
+      ' 次（全量 ' + result.record.calendar.summary.fullFetches +
+      ' / 304 ' + result.record.calendar.summary.notModified +
+      '），日历体传输合计 ' + result.record.calendar.summary.totalBodyBytes + ' 字节');
+    if (!result.record.pass) process.exitCode = 2;
   } else throw new Error('未知命令 ' + command);
 }
 

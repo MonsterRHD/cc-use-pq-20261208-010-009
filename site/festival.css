@@ -21,4 +21,31 @@ article h2{font-size:1.15rem;margin:.4em 0}
 #tool{background:#fff;padding:1rem}
 #itinerary li{margin:.4rem 0}
 #itinerary [data-issue]{padding:.35rem;background:#f3e2e4}
+#subscription-manager h3{margin:1.1rem 0 .4rem}
+.sub-intro{background:#f0dfe5;padding:.7rem .9rem;border-radius:.35rem}
+.sub-create{display:block;background:#fff;border:1px solid #e4d4d7;border-radius:.4rem;padding:.8rem;margin:.6rem 0}
+.sub-create label{margin:.45rem 0}
+.sub-field-label{margin:.5rem 0 .2rem;font-weight:600}
+.sub-choice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:.35rem;margin:.4rem 0}
+.sub-choice{display:flex;align-items:start;gap:.45rem;font-size:.92rem;background:#faf6f2;border:1px solid #eadddf;border-radius:.3rem;padding:.35rem .45rem}
+.sub-choice input{margin-top:.2rem}
+.sub-card{background:#fff;border:1px solid #e4d4d7;border-radius:.4rem;padding:.85rem;margin:.7rem 0}
+.sub-card h3{margin:.2rem 0 .5rem}
+.sub-url-row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.sub-url-row input{flex:1 1 320px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82rem;background:#faf6f2}
+.sub-url-row a{white-space:nowrap}
+.sub-card [data-sub-sync]{background:#eef3ea;border-radius:.3rem;padding:.45rem .6rem;margin:.6rem 0}
+.sub-card ul{list-style:none;padding:0;margin:.3rem 0}
+.sub-card [data-sub-items] li,[data-sub-removed-list] li{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem;padding:.35rem .2rem;border-bottom:1px dashed #eadddf}
+.sub-badge{display:inline-block;border-radius:999px;padding:.05rem .6rem;font-size:.8rem;font-weight:700;white-space:nowrap}
+.sub-badge-ok{background:#dfeadd;color:#2f5d33}
+.sub-badge-conflict{background:#f6d9c8;color:#8a4318}
+.sub-badge-cancelled{background:#e7c6d2;color:#7a1f45}
+.sub-detail{flex-basis:100%;margin:.15rem 0 0;color:#6b4a57;font-size:.88rem}
+.sub-cancel-reason{color:#7a1f45}
+.sub-muted{color:#8a7480;font-size:.9rem}
+.sub-editor{border:1px solid #e4d4d7;border-radius:.35rem;margin-top:.7rem;padding:.6rem .8rem}
+.sub-editor legend{font-weight:700;padding:0 .3rem}
+#sub-page-events{list-style:none;padding:0;margin:.3rem 0}
+#sub-page-events li{background:#fff;border-left:4px solid #6c3250;padding:.4rem .6rem;margin:.35rem 0;border-radius:0 .3rem .3rem 0;font-size:.92rem}
 @media(max-width:520px){header{align-items:start;flex-direction:column}main{width:95%}form label{flex:1 0 40%}}

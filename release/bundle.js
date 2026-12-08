@@ -78,6 +78,7 @@ export async function build(folder,mode='split') {
       if (chunk.isEntry) entry = name;
       if (modules.includes('site/planner.js')) features.plan = name;
       if (modules.includes('site/dispatch.js')) features.dispatch = name;
+      if (modules.includes('site/subscriptions.js')) features.subscriptions = name;
       assets[name] = await fileRecord(stage,name,chunk.imports,chunk.dynamicImports,modules);
     }
     await fs.copyFile(path.join(root,'site/festival.css'),path.join(stage,'festival.css'));

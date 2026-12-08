@@ -1,0 +1,1895 @@
+{
+  "schema": 1,
+  "at": "2026-12-08T16:09:38.894Z",
+  "finishedAt": "2026-12-08T16:09:48.055Z",
+  "pass": true,
+  "directory": "/workspace/reports/subscriptions-2026-12-08T16-09-38",
+  "build": {
+    "id": "cdff8d9da1e7c91c85e45ae3216e255ca8d9c5ae78c23f785685b76e31b6c98b",
+    "mode": "split",
+    "entry": "chunks/dashboard-342a9b15.js",
+    "features": {
+      "dispatch": "chunks/dispatch-3683b689.js",
+      "plan": "chunks/planner-69e4764a.js",
+      "subscriptions": "chunks/subscriptions-9b79bdac.js"
+    },
+    "impact": {
+      "id": "cdff8d9da1e7c91c85e45ae3216e255ca8d9c5ae78c23f785685b76e31b6c98b",
+      "mode": "split",
+      "initialGzip": 4639,
+      "planGzip": 1818,
+      "dispatchGzip": 1072,
+      "allGzip": 12554
+    }
+  },
+  "server": {
+    "url": "http://127.0.0.1:44035"
+  },
+  "groups": [
+    {
+      "key": "A",
+      "id": "914b8c757ee247f9b88970eea5fe79fe",
+      "name": "一组·改期仍可赶到",
+      "url": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics",
+      "absoluteUrl": "http://127.0.0.1:44035/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics",
+      "initialIds": [
+        "opening",
+        "curator"
+      ]
+    },
+    {
+      "key": "B",
+      "id": "d86ba101f2e24283b95d922eeabc1a08",
+      "name": "二组·改期冲突伴随取消",
+      "url": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08/ics",
+      "absoluteUrl": "http://127.0.0.1:44035/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08/ics",
+      "initialIds": [
+        "opening",
+        "curator",
+        "patterns"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "title": "1. curator 改期+换馆（仍可赶到）",
+      "version": 2,
+      "propagationMs": 45,
+      "change": "curator → 演示庭院 09:40–10:22（v1 交流展厅 09:30–10:12）",
+      "refreshes": [
+        {
+          "group": "A",
+          "label": "A-03-reachable-move-v2",
+          "at": "2026-12-08T16:09:40.035Z",
+          "waitMs": 193.19,
+          "durationMs": 1.16,
+          "status": 200,
+          "conditional": true,
+          "requestEtag": "\"503c08d45473141389137f852dcb2b7c193295f9e0c445488c6adcc7730a7ddd\"",
+          "responseEtag": "\"8b1b2c61b355126ebffa3a49528bf9ba5f71b1aa15db764d116082bb6397d1c6\"",
+          "bodyBytes": 1172,
+          "contentLength": 1172,
+          "events": [
+            {
+              "uid": "2026-11-22.opening@festival.local",
+              "sequence": 2,
+              "status": "CONFIRMED",
+              "start": "20261122T003000Z",
+              "end": "20261122T011000Z",
+              "summary": "开场与规则介绍",
+              "location": "竞赛大厅",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": null,
+              "description": "本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 2"
+            },
+            {
+              "uid": "2026-11-22.curator@festival.local",
+              "sequence": 2,
+              "status": "CONFIRMED",
+              "start": "20261122T014000Z",
+              "end": "20261122T022200Z",
+              "summary": "交流展导览",
+              "location": "演示庭院",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": null,
+              "description": "本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 2 · 最近变更：交流展导览移至演示庭院并推迟开场"
+            }
+          ],
+          "savedFile": "ics/A-03-reachable-move-v2.ics",
+          "sha256": "8b1b2c61b355126ebffa3a49528bf9ba5f71b1aa15db764d116082bb6397d1c6",
+          "endedAt": 1376.922667
+        },
+        {
+          "group": "A",
+          "label": "A-04-after-v2-304",
+          "at": "2026-12-08T16:09:40.040Z",
+          "waitMs": 4.31,
+          "durationMs": 1.69,
+          "status": 304,
+          "conditional": true,
+          "requestEtag": "\"8b1b2c61b355126ebffa3a49528bf9ba5f71b1aa15db764d116082bb6397d1c6\"",
+          "responseEtag": "\"8b1b2c61b355126ebffa3a49528bf9ba5f71b1aa15db764d116082bb6397d1c6\"",
+          "bodyBytes": 0,
+          "contentLength": 0,
+          "events": [],
+          "savedFile": null,
+          "sha256": null,
+          "endedAt": 1382.945375
+        },
+        {
+          "group": "B",
+          "label": "B-03-v2-shared-move",
+          "at": "2026-12-08T16:09:40.042Z",
+          "waitMs": 199.37,
+          "durationMs": 0.98,
+          "status": 200,
+          "conditional": true,
+          "requestEtag": "\"323503ad320931f26541b6fd5d12001ede9af4e3e0f4bd83a9852442087e4953\"",
+          "responseEtag": "\"936b13ab37e404f1407c3a3a59caee7d224696e5a56184aa168a3250960e1138\"",
+          "bodyBytes": 1538,
+          "contentLength": 1538,
+          "events": [
+            {
+              "uid": "2026-11-22.opening@festival.local",
+              "sequence": 2,
+              "status": "CONFIRMED",
+              "start": "20261122T003000Z",
+              "end": "20261122T011000Z",
+              "summary": "开场与规则介绍",
+              "location": "竞赛大厅",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": null,
+              "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 2"
+            },
+            {
+              "uid": "2026-11-22.curator@festival.local",
+              "sequence": 2,
+              "status": "CONFIRMED",
+              "start": "20261122T014000Z",
+              "end": "20261122T022200Z",
+              "summary": "交流展导览",
+              "location": "演示庭院",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": null,
+              "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 2 · 最近变更：交流展导览移至演示庭院并推迟开场"
+            },
+            {
+              "uid": "2026-11-22.patterns@festival.local",
+              "sequence": 2,
+              "status": "CONFIRMED",
+              "start": "20261122T032500Z",
+              "end": "20261122T041000Z",
+              "summary": "传统纹样分享",
+              "location": "交流展厅",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": null,
+              "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 2"
+            }
+          ],
+          "savedFile": "ics/B-03-v2-shared-move.ics",
+          "sha256": "936b13ab37e404f1407c3a3a59caee7d224696e5a56184aa168a3250960e1138",
+          "endedAt": 1384.187917
+        }
+      ],
+      "keyContent": "A 组 curator 同 UID：SEQUENCE 1→2，DTSTART 20261122T014000Z，LOCATION 演示庭院；opening 08:30 竞赛大厅不变；核对 possible=true（间隔 30 分钟 ≥ 步行 8 分钟）。"
+    },
+    {
+      "title": "2. curator 提前改回展厅 → 步行冲突",
+      "version": 3,
+      "propagationMs": 46,
+      "change": "curator → 交流展厅 09:15–09:42（与 opening 08:30–09:10 间隔仅 5 分钟 < hall→gallery 14）",
+      "refreshes": [
+        {
+          "group": "B",
+          "label": "B-04-conflict-v3",
+          "at": "2026-12-08T16:09:40.165Z",
+          "waitMs": 121.47,
+          "durationMs": 1.63,
+          "status": 200,
+          "conditional": true,
+          "requestEtag": "\"936b13ab37e404f1407c3a3a59caee7d224696e5a56184aa168a3250960e1138\"",
+          "responseEtag": "\"0c67a9520b35859db8e25e4f0999377c5c78944b00aa5d11e7c049893c7bd427\"",
+          "bodyBytes": 1600,
+          "contentLength": 1600,
+          "events": [
+            {
+              "uid": "2026-11-22.opening@festival.local",
+              "sequence": 3,
+              "status": "CONFIRMED",
+              "start": "20261122T003000Z",
+              "end": "20261122T011000Z",
+              "summary": "开场与规则介绍",
+              "location": "竞赛大厅",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": null,
+              "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 3"
+            },
+            {
+              "uid": "2026-11-22.curator@festival.local",
+              "sequence": 3,
+              "status": "CONFIRMED",
+              "start": "20261122T011500Z",
+              "end": "20261122T014200Z",
+              "summary": "交流展导览",
+              "location": "交流展厅",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": "travel",
+              "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 3 · 最近变更：为配合直播临时改回交流展厅并提前 · 当前步行核对：travel"
+            },
+            {
+              "uid": "2026-11-22.patterns@festival.local",
+              "sequence": 3,
+              "status": "CONFIRMED",
+              "start": "20261122T032500Z",
+              "end": "20261122T041000Z",
+              "summary": "传统纹样分享",
+              "location": "交流展厅",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": null,
+              "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 3"
+            }
+          ],
+          "savedFile": "ics/B-04-conflict-v3.ics",
+          "sha256": "0c67a9520b35859db8e25e4f0999377c5c78944b00aa5d11e7c049893c7bd427",
+          "endedAt": 1507.443917
+        },
+        {
+          "group": "A",
+          "label": "A-05-v3-shared-conflict",
+          "at": "2026-12-08T16:09:40.173Z",
+          "waitMs": 131.34,
+          "durationMs": 0.34,
+          "status": 200,
+          "conditional": true,
+          "requestEtag": "\"8b1b2c61b355126ebffa3a49528bf9ba5f71b1aa15db764d116082bb6397d1c6\"",
+          "responseEtag": "\"af23c438b17c97d7075444ebeb436522394230c85fa44367444c42a36ddf1daa\"",
+          "bodyBytes": 1234,
+          "contentLength": 1234,
+          "events": [
+            {
+              "uid": "2026-11-22.opening@festival.local",
+              "sequence": 3,
+              "status": "CONFIRMED",
+              "start": "20261122T003000Z",
+              "end": "20261122T011000Z",
+              "summary": "开场与规则介绍",
+              "location": "竞赛大厅",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": null,
+              "description": "本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 3"
+            },
+            {
+              "uid": "2026-11-22.curator@festival.local",
+              "sequence": 3,
+              "status": "CONFIRMED",
+              "start": "20261122T011500Z",
+              "end": "20261122T014200Z",
+              "summary": "交流展导览",
+              "location": "交流展厅",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": "travel",
+              "description": "本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 3 · 最近变更：为配合直播临时改回交流展厅并提前 · 当前步行核对：travel"
+            }
+          ],
+          "savedFile": "ics/A-05-v3-shared-conflict.ics",
+          "sha256": "af23c438b17c97d7075444ebeb436522394230c85fa44367444c42a36ddf1daa",
+          "endedAt": 1514.6925
+        }
+      ],
+      "keyContent": "B 订阅仍含 3 个 VEVENT，curator 同 UID 更新为 20261122T011500Z/20261122T014200Z、LOCATION 交流展厅、SEQUENCE 3，X-FESTIVAL-PLAN-POSSIBLE:false；页面给出 gap 5/required 14。一次性 /api/calendar 对同组返回 422，过期版本返回 409，可行子集仍 200。"
+    },
+    {
+      "title": "3. patterns 取消（冲突伴随取消）",
+      "version": 4,
+      "propagationMs": 59,
+      "change": "patterns（传统纹样分享 11:25–12:10 交流展厅）状态改为 cancelled，缘由：展品检修",
+      "refreshes": [
+        {
+          "group": "B",
+          "label": "B-05-conflict-plus-cancel-v4",
+          "at": "2026-12-08T16:09:40.303Z",
+          "waitMs": 136.4,
+          "durationMs": 0.89,
+          "status": 200,
+          "conditional": true,
+          "requestEtag": "\"0c67a9520b35859db8e25e4f0999377c5c78944b00aa5d11e7c049893c7bd427\"",
+          "responseEtag": "\"c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0\"",
+          "bodyBytes": 1654,
+          "contentLength": 1654,
+          "events": [
+            {
+              "uid": "2026-11-22.opening@festival.local",
+              "sequence": 4,
+              "status": "CONFIRMED",
+              "start": "20261122T003000Z",
+              "end": "20261122T011000Z",
+              "summary": "开场与规则介绍",
+              "location": "竞赛大厅",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": null,
+              "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 4"
+            },
+            {
+              "uid": "2026-11-22.curator@festival.local",
+              "sequence": 4,
+              "status": "CONFIRMED",
+              "start": "20261122T011500Z",
+              "end": "20261122T014200Z",
+              "summary": "交流展导览",
+              "location": "交流展厅",
+              "state": "scheduled",
+              "withdrawn": null,
+              "issue": "travel",
+              "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 4 · 最近变更：为配合直播临时改回交流展厅并提前 · 当前步行核对：travel"
+            },
+            {
+              "uid": "2026-11-22.patterns@festival.local",
+              "sequence": 4,
+              "status": "CANCELLED",
+              "start": "20261122T032500Z",
+              "end": "20261122T041000Z",
+              "summary": "传统纹样分享",
+              "location": "交流展厅",
+              "state": "cancelled",
+              "withdrawn": null,
+              "issue": null,
+              "description": "本地演示赛程 · 版本 4 · 该场次已由场务取消：传统纹样分享因展品检修，本场取消"
+            }
+          ],
+          "savedFile": "ics/B-05-conflict-plus-cancel-v4.ics",
+          "sha256": "c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0",
+          "endedAt": 1644.865709
+        },
+        {
+          "group": "B",
+          "label": "B-06-after-v4-304",
+          "at": "2026-12-08T16:09:40.307Z",
+          "waitMs": 3.05,
+          "durationMs": 0.47,
+          "status": 304,
+          "conditional": true,
+          "requestEtag": "\"c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0\"",
+          "responseEtag": "\"c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0\"",
+          "bodyBytes": 0,
+          "contentLength": 0,
+          "events": [],
+          "savedFile": null,
+          "sha256": null,
+          "endedAt": 1648.388542
+        }
+      ],
+      "keyContent": "B 的 patterns 同 UID 输出 STATUS:CANCELLED、SEQUENCE 4、DESCRIPTION 含取消缘由与 X-FESTIVAL-STATE:cancelled；curator 保留冲突新时间；VCALENDAR X-FESTIVAL-PLAN-POSSIBLE:false。"
+    }
+  ],
+  "page": {
+    "homeJsRequests": [
+      "/chunks/dashboard-342a9b15.js"
+    ],
+    "subChunkRequest": "/chunks/subscriptions-9b79bdac.js",
+    "subChunkTiming": {
+      "transferSize": 4416,
+      "encodedBodySize": 4116,
+      "decodedBodySize": 14235,
+      "durationMs": 1.8
+    },
+    "traffic": [
+      {
+        "method": "POST",
+        "path": "/api/subscriptions",
+        "status": 201,
+        "contentLength": 792
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+        "status": 200,
+        "contentLength": 792
+      },
+      {
+        "method": "POST",
+        "path": "/api/subscriptions",
+        "status": 201,
+        "contentLength": 985
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+        "status": 200,
+        "contentLength": 792
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+        "status": 200,
+        "contentLength": 985
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+        "status": 200,
+        "contentLength": 838
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+        "status": 200,
+        "contentLength": 1031
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+        "status": 200,
+        "contentLength": 987
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+        "status": 200,
+        "contentLength": 1180
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+        "status": 200,
+        "contentLength": 987
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+        "status": 200,
+        "contentLength": 1297
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+        "status": 200,
+        "contentLength": 809
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+        "status": 200,
+        "contentLength": 809
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+        "status": 200,
+        "contentLength": 1297
+      }
+    ],
+    "changes": [
+      {
+        "version": 2,
+        "at": "2026-12-08T16:09:40.035Z",
+        "change": {
+          "id": "curator",
+          "stage": "court",
+          "start": 580,
+          "end": 622,
+          "reason": "交流展导览移至演示庭院并推迟开场"
+        },
+        "propagationMs": 45,
+        "updatesText": "交流展导览 · 09:40–10:22 · 演示庭院\n\n交流展导览移至演示庭院并推迟开场",
+        "eventLog": [
+          {
+            "version": "2",
+            "text": "[16:09:40] 赛程版本 v2 · 交流展导览 · 09:40–10:22 · 演示庭院"
+          }
+        ],
+        "cardA": "已核对赛程 v2：2 场选择 · 2 场正常 · 0 场赛事取消 · 0 处步行冲突 · 0 场已移出；当前计划可行。",
+        "cardB": "已核对赛程 v2：3 场选择 · 3 场正常 · 0 场赛事取消 · 0 处步行冲突 · 0 场已移出；当前计划可行。"
+      },
+      {
+        "version": 3,
+        "at": "2026-12-08T16:09:40.163Z",
+        "change": {
+          "id": "curator",
+          "stage": "gallery",
+          "start": 555,
+          "end": 582,
+          "reason": "为配合直播临时改回交流展厅并提前"
+        },
+        "propagationMs": 46,
+        "updatesText": "交流展导览 · 09:15–09:42 · 交流展厅\n\n为配合直播临时改回交流展厅并提前",
+        "eventLog": [
+          {
+            "version": "3",
+            "text": "[16:09:40] 赛程版本 v3 · 交流展导览 · 09:15–09:42 · 交流展厅"
+          },
+          {
+            "version": "2",
+            "text": "[16:09:40] 赛程版本 v2 · 交流展导览 · 09:40–10:22 · 演示庭院"
+          }
+        ],
+        "cardA": "已核对赛程 v3：2 场选择 · 2 场正常 · 0 场赛事取消 · 1 处步行冲突 · 0 场已移出；当前计划需调整（订阅仍保留真实变更）。",
+        "cardB": "已核对赛程 v3：3 场选择 · 3 场正常 · 0 场赛事取消 · 1 处步行冲突 · 0 场已移出；当前计划需调整（订阅仍保留真实变更）。"
+      },
+      {
+        "version": 4,
+        "at": "2026-12-08T16:09:40.300Z",
+        "change": {
+          "id": "patterns",
+          "state": "cancelled",
+          "reason": "传统纹样分享因展品检修，本场取消"
+        },
+        "propagationMs": 59,
+        "updatesText": "传统纹样分享 · 已取消\n\n传统纹样分享因展品检修，本场取消",
+        "eventLog": [
+          {
+            "version": "4",
+            "text": "[16:09:40] 赛程版本 v4 · 传统纹样分享 · 已取消 · 传统纹样分享因展品检修，本场取消"
+          },
+          {
+            "version": "3",
+            "text": "[16:09:40] 赛程版本 v3 · 交流展导览 · 09:15–09:42 · 交流展厅"
+          },
+          {
+            "version": "2",
+            "text": "[16:09:40] 赛程版本 v2 · 交流展导览 · 09:40–10:22 · 演示庭院"
+          }
+        ],
+        "cardA": "已核对赛程 v4：2 场选择 · 2 场正常 · 0 场赛事取消 · 1 处步行冲突 · 0 场已移出；当前计划需调整（订阅仍保留真实变更）。",
+        "cardB": "已核对赛程 v4：3 场选择 · 2 场正常 · 1 场赛事取消 · 1 处步行冲突 · 0 场已移出；当前计划需调整（订阅仍保留真实变更）。"
+      }
+    ],
+    "errors": [],
+    "chunkRequests": [
+      {
+        "method": "GET",
+        "path": "/festival.css"
+      },
+      {
+        "method": "GET",
+        "path": "/chunks/dashboard-342a9b15.js"
+      },
+      {
+        "method": "GET",
+        "path": "/chunks/subscriptions-9b79bdac.js"
+      }
+    ],
+    "reopenTraffic": [
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+        "status": 200,
+        "contentLength": 879
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+        "status": 200,
+        "contentLength": 1220
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+        "status": 200,
+        "contentLength": 879
+      },
+      {
+        "method": "GET",
+        "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+        "status": 200,
+        "contentLength": 1220
+      }
+    ],
+    "reloadObserved": true
+  },
+  "calendar": {
+    "refreshes": [
+      {
+        "group": "A",
+        "label": "A-01-initial-v1",
+        "at": "2026-12-08T16:09:39.829Z",
+        "waitMs": null,
+        "durationMs": 7.52,
+        "status": 200,
+        "conditional": false,
+        "requestEtag": null,
+        "responseEtag": "\"503c08d45473141389137f852dcb2b7c193295f9e0c445488c6adcc7730a7ddd\"",
+        "bodyBytes": 1102,
+        "contentLength": 1102,
+        "events": [
+          {
+            "uid": "2026-11-22.opening@festival.local",
+            "sequence": 1,
+            "status": "CONFIRMED",
+            "start": "20261122T003000Z",
+            "end": "20261122T011000Z",
+            "summary": "开场与规则介绍",
+            "location": "竞赛大厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 1"
+          },
+          {
+            "uid": "2026-11-22.curator@festival.local",
+            "sequence": 1,
+            "status": "CONFIRMED",
+            "start": "20261122T013000Z",
+            "end": "20261122T021200Z",
+            "summary": "交流展导览",
+            "location": "交流展厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 1"
+          }
+        ],
+        "savedFile": "ics/A-01-initial-v1.ics",
+        "sha256": "503c08d45473141389137f852dcb2b7c193295f9e0c445488c6adcc7730a7ddd",
+        "endedAt": 1178.27225
+      },
+      {
+        "group": "B",
+        "label": "B-01-initial-v1",
+        "at": "2026-12-08T16:09:39.838Z",
+        "waitMs": null,
+        "durationMs": 1.13,
+        "status": 200,
+        "conditional": false,
+        "requestEtag": null,
+        "responseEtag": "\"323503ad320931f26541b6fd5d12001ede9af4e3e0f4bd83a9852442087e4953\"",
+        "bodyBytes": 1468,
+        "contentLength": 1468,
+        "events": [
+          {
+            "uid": "2026-11-22.opening@festival.local",
+            "sequence": 1,
+            "status": "CONFIRMED",
+            "start": "20261122T003000Z",
+            "end": "20261122T011000Z",
+            "summary": "开场与规则介绍",
+            "location": "竞赛大厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 1"
+          },
+          {
+            "uid": "2026-11-22.curator@festival.local",
+            "sequence": 1,
+            "status": "CONFIRMED",
+            "start": "20261122T013000Z",
+            "end": "20261122T021200Z",
+            "summary": "交流展导览",
+            "location": "交流展厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 1"
+          },
+          {
+            "uid": "2026-11-22.patterns@festival.local",
+            "sequence": 1,
+            "status": "CONFIRMED",
+            "start": "20261122T032500Z",
+            "end": "20261122T041000Z",
+            "summary": "传统纹样分享",
+            "location": "交流展厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 1"
+          }
+        ],
+        "savedFile": "ics/B-01-initial-v1.ics",
+        "sha256": "323503ad320931f26541b6fd5d12001ede9af4e3e0f4bd83a9852442087e4953",
+        "endedAt": 1180.617417
+      },
+      {
+        "group": "A",
+        "label": "A-02-unchanged-304",
+        "at": "2026-12-08T16:09:39.840Z",
+        "waitMs": 2.96,
+        "durationMs": 1.16,
+        "status": 304,
+        "conditional": true,
+        "requestEtag": "\"503c08d45473141389137f852dcb2b7c193295f9e0c445488c6adcc7730a7ddd\"",
+        "responseEtag": "\"503c08d45473141389137f852dcb2b7c193295f9e0c445488c6adcc7730a7ddd\"",
+        "bodyBytes": 0,
+        "contentLength": 0,
+        "events": [],
+        "savedFile": null,
+        "sha256": null,
+        "endedAt": 1182.461875
+      },
+      {
+        "group": "B",
+        "label": "B-02-unchanged-304",
+        "at": "2026-12-08T16:09:39.841Z",
+        "waitMs": 1.87,
+        "durationMs": 1.1,
+        "status": 304,
+        "conditional": true,
+        "requestEtag": "\"323503ad320931f26541b6fd5d12001ede9af4e3e0f4bd83a9852442087e4953\"",
+        "responseEtag": "\"323503ad320931f26541b6fd5d12001ede9af4e3e0f4bd83a9852442087e4953\"",
+        "bodyBytes": 0,
+        "contentLength": 0,
+        "events": [],
+        "savedFile": null,
+        "sha256": null,
+        "endedAt": 1183.599375
+      },
+      {
+        "group": "A",
+        "label": "A-03-reachable-move-v2",
+        "at": "2026-12-08T16:09:40.035Z",
+        "waitMs": 193.19,
+        "durationMs": 1.16,
+        "status": 200,
+        "conditional": true,
+        "requestEtag": "\"503c08d45473141389137f852dcb2b7c193295f9e0c445488c6adcc7730a7ddd\"",
+        "responseEtag": "\"8b1b2c61b355126ebffa3a49528bf9ba5f71b1aa15db764d116082bb6397d1c6\"",
+        "bodyBytes": 1172,
+        "contentLength": 1172,
+        "events": [
+          {
+            "uid": "2026-11-22.opening@festival.local",
+            "sequence": 2,
+            "status": "CONFIRMED",
+            "start": "20261122T003000Z",
+            "end": "20261122T011000Z",
+            "summary": "开场与规则介绍",
+            "location": "竞赛大厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 2"
+          },
+          {
+            "uid": "2026-11-22.curator@festival.local",
+            "sequence": 2,
+            "status": "CONFIRMED",
+            "start": "20261122T014000Z",
+            "end": "20261122T022200Z",
+            "summary": "交流展导览",
+            "location": "演示庭院",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 2 · 最近变更：交流展导览移至演示庭院并推迟开场"
+          }
+        ],
+        "savedFile": "ics/A-03-reachable-move-v2.ics",
+        "sha256": "8b1b2c61b355126ebffa3a49528bf9ba5f71b1aa15db764d116082bb6397d1c6",
+        "endedAt": 1376.922667
+      },
+      {
+        "group": "A",
+        "label": "A-04-after-v2-304",
+        "at": "2026-12-08T16:09:40.040Z",
+        "waitMs": 4.31,
+        "durationMs": 1.69,
+        "status": 304,
+        "conditional": true,
+        "requestEtag": "\"8b1b2c61b355126ebffa3a49528bf9ba5f71b1aa15db764d116082bb6397d1c6\"",
+        "responseEtag": "\"8b1b2c61b355126ebffa3a49528bf9ba5f71b1aa15db764d116082bb6397d1c6\"",
+        "bodyBytes": 0,
+        "contentLength": 0,
+        "events": [],
+        "savedFile": null,
+        "sha256": null,
+        "endedAt": 1382.945375
+      },
+      {
+        "group": "B",
+        "label": "B-03-v2-shared-move",
+        "at": "2026-12-08T16:09:40.042Z",
+        "waitMs": 199.37,
+        "durationMs": 0.98,
+        "status": 200,
+        "conditional": true,
+        "requestEtag": "\"323503ad320931f26541b6fd5d12001ede9af4e3e0f4bd83a9852442087e4953\"",
+        "responseEtag": "\"936b13ab37e404f1407c3a3a59caee7d224696e5a56184aa168a3250960e1138\"",
+        "bodyBytes": 1538,
+        "contentLength": 1538,
+        "events": [
+          {
+            "uid": "2026-11-22.opening@festival.local",
+            "sequence": 2,
+            "status": "CONFIRMED",
+            "start": "20261122T003000Z",
+            "end": "20261122T011000Z",
+            "summary": "开场与规则介绍",
+            "location": "竞赛大厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 2"
+          },
+          {
+            "uid": "2026-11-22.curator@festival.local",
+            "sequence": 2,
+            "status": "CONFIRMED",
+            "start": "20261122T014000Z",
+            "end": "20261122T022200Z",
+            "summary": "交流展导览",
+            "location": "演示庭院",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 2 · 最近变更：交流展导览移至演示庭院并推迟开场"
+          },
+          {
+            "uid": "2026-11-22.patterns@festival.local",
+            "sequence": 2,
+            "status": "CONFIRMED",
+            "start": "20261122T032500Z",
+            "end": "20261122T041000Z",
+            "summary": "传统纹样分享",
+            "location": "交流展厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 2"
+          }
+        ],
+        "savedFile": "ics/B-03-v2-shared-move.ics",
+        "sha256": "936b13ab37e404f1407c3a3a59caee7d224696e5a56184aa168a3250960e1138",
+        "endedAt": 1384.187917
+      },
+      {
+        "group": "B",
+        "label": "B-04-conflict-v3",
+        "at": "2026-12-08T16:09:40.165Z",
+        "waitMs": 121.47,
+        "durationMs": 1.63,
+        "status": 200,
+        "conditional": true,
+        "requestEtag": "\"936b13ab37e404f1407c3a3a59caee7d224696e5a56184aa168a3250960e1138\"",
+        "responseEtag": "\"0c67a9520b35859db8e25e4f0999377c5c78944b00aa5d11e7c049893c7bd427\"",
+        "bodyBytes": 1600,
+        "contentLength": 1600,
+        "events": [
+          {
+            "uid": "2026-11-22.opening@festival.local",
+            "sequence": 3,
+            "status": "CONFIRMED",
+            "start": "20261122T003000Z",
+            "end": "20261122T011000Z",
+            "summary": "开场与规则介绍",
+            "location": "竞赛大厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 3"
+          },
+          {
+            "uid": "2026-11-22.curator@festival.local",
+            "sequence": 3,
+            "status": "CONFIRMED",
+            "start": "20261122T011500Z",
+            "end": "20261122T014200Z",
+            "summary": "交流展导览",
+            "location": "交流展厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": "travel",
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 3 · 最近变更：为配合直播临时改回交流展厅并提前 · 当前步行核对：travel"
+          },
+          {
+            "uid": "2026-11-22.patterns@festival.local",
+            "sequence": 3,
+            "status": "CONFIRMED",
+            "start": "20261122T032500Z",
+            "end": "20261122T041000Z",
+            "summary": "传统纹样分享",
+            "location": "交流展厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 3"
+          }
+        ],
+        "savedFile": "ics/B-04-conflict-v3.ics",
+        "sha256": "0c67a9520b35859db8e25e4f0999377c5c78944b00aa5d11e7c049893c7bd427",
+        "endedAt": 1507.443917
+      },
+      {
+        "group": "A",
+        "label": "A-05-v3-shared-conflict",
+        "at": "2026-12-08T16:09:40.173Z",
+        "waitMs": 131.34,
+        "durationMs": 0.34,
+        "status": 200,
+        "conditional": true,
+        "requestEtag": "\"8b1b2c61b355126ebffa3a49528bf9ba5f71b1aa15db764d116082bb6397d1c6\"",
+        "responseEtag": "\"af23c438b17c97d7075444ebeb436522394230c85fa44367444c42a36ddf1daa\"",
+        "bodyBytes": 1234,
+        "contentLength": 1234,
+        "events": [
+          {
+            "uid": "2026-11-22.opening@festival.local",
+            "sequence": 3,
+            "status": "CONFIRMED",
+            "start": "20261122T003000Z",
+            "end": "20261122T011000Z",
+            "summary": "开场与规则介绍",
+            "location": "竞赛大厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 3"
+          },
+          {
+            "uid": "2026-11-22.curator@festival.local",
+            "sequence": 3,
+            "status": "CONFIRMED",
+            "start": "20261122T011500Z",
+            "end": "20261122T014200Z",
+            "summary": "交流展导览",
+            "location": "交流展厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": "travel",
+            "description": "本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 3 · 最近变更：为配合直播临时改回交流展厅并提前 · 当前步行核对：travel"
+          }
+        ],
+        "savedFile": "ics/A-05-v3-shared-conflict.ics",
+        "sha256": "af23c438b17c97d7075444ebeb436522394230c85fa44367444c42a36ddf1daa",
+        "endedAt": 1514.6925
+      },
+      {
+        "group": "B",
+        "label": "B-05-conflict-plus-cancel-v4",
+        "at": "2026-12-08T16:09:40.303Z",
+        "waitMs": 136.4,
+        "durationMs": 0.89,
+        "status": 200,
+        "conditional": true,
+        "requestEtag": "\"0c67a9520b35859db8e25e4f0999377c5c78944b00aa5d11e7c049893c7bd427\"",
+        "responseEtag": "\"c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0\"",
+        "bodyBytes": 1654,
+        "contentLength": 1654,
+        "events": [
+          {
+            "uid": "2026-11-22.opening@festival.local",
+            "sequence": 4,
+            "status": "CONFIRMED",
+            "start": "20261122T003000Z",
+            "end": "20261122T011000Z",
+            "summary": "开场与规则介绍",
+            "location": "竞赛大厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 4"
+          },
+          {
+            "uid": "2026-11-22.curator@festival.local",
+            "sequence": 4,
+            "status": "CONFIRMED",
+            "start": "20261122T011500Z",
+            "end": "20261122T014200Z",
+            "summary": "交流展导览",
+            "location": "交流展厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": "travel",
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 4 · 最近变更：为配合直播临时改回交流展厅并提前 · 当前步行核对：travel"
+          },
+          {
+            "uid": "2026-11-22.patterns@festival.local",
+            "sequence": 4,
+            "status": "CANCELLED",
+            "start": "20261122T032500Z",
+            "end": "20261122T041000Z",
+            "summary": "传统纹样分享",
+            "location": "交流展厅",
+            "state": "cancelled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程 · 版本 4 · 该场次已由场务取消：传统纹样分享因展品检修，本场取消"
+          }
+        ],
+        "savedFile": "ics/B-05-conflict-plus-cancel-v4.ics",
+        "sha256": "c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0",
+        "endedAt": 1644.865709
+      },
+      {
+        "group": "B",
+        "label": "B-06-after-v4-304",
+        "at": "2026-12-08T16:09:40.307Z",
+        "waitMs": 3.05,
+        "durationMs": 0.47,
+        "status": 304,
+        "conditional": true,
+        "requestEtag": "\"c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0\"",
+        "responseEtag": "\"c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0\"",
+        "bodyBytes": 0,
+        "contentLength": 0,
+        "events": [],
+        "savedFile": null,
+        "sha256": null,
+        "endedAt": 1648.388542
+      },
+      {
+        "group": "A",
+        "label": "A-06-remove-opening-user",
+        "at": "2026-12-08T16:09:44.483Z",
+        "waitMs": 4309.13,
+        "durationMs": 1.87,
+        "status": 200,
+        "conditional": true,
+        "requestEtag": "\"af23c438b17c97d7075444ebeb436522394230c85fa44367444c42a36ddf1daa\"",
+        "responseEtag": "\"47cec6e7e656b2a84a082d08a6a7d2fe58e59c9baeac0742b8417676eeac6e81\"",
+        "bodyBytes": 1347,
+        "contentLength": 1347,
+        "events": [
+          {
+            "uid": "2026-11-22.curator@festival.local",
+            "sequence": 4,
+            "status": "CONFIRMED",
+            "start": "20261122T011500Z",
+            "end": "20261122T014200Z",
+            "summary": "交流展导览",
+            "location": "交流展厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 4 · 最近变更：为配合直播临时改回交流展厅并提前"
+          },
+          {
+            "uid": "2026-11-22.opening@festival.local",
+            "sequence": 24006,
+            "status": "CANCELLED",
+            "start": "20261122T003000Z",
+            "end": "20261122T011000Z",
+            "summary": "开场与规则介绍",
+            "location": "竞赛大厅",
+            "state": "withdrawn",
+            "withdrawn": "user-removed",
+            "issue": null,
+            "description": "你已将「开场与规则介绍」移出订阅「一组·改期仍可赶到」，本订阅中的旧提醒随之撤回；赛事本身是否举行以赛程页面为准。移出时间 2026-12-08T16:09:43.443Z"
+          }
+        ],
+        "savedFile": "ics/A-06-remove-opening-user.ics",
+        "sha256": "47cec6e7e656b2a84a082d08a6a7d2fe58e59c9baeac0742b8417676eeac6e81",
+        "endedAt": 5825.877044
+      },
+      {
+        "group": "A",
+        "label": "A-07-after-removal-304",
+        "at": "2026-12-08T16:09:44.486Z",
+        "waitMs": 1.49,
+        "durationMs": 1.07,
+        "status": 304,
+        "conditional": true,
+        "requestEtag": "\"47cec6e7e656b2a84a082d08a6a7d2fe58e59c9baeac0742b8417676eeac6e81\"",
+        "responseEtag": "\"47cec6e7e656b2a84a082d08a6a7d2fe58e59c9baeac0742b8417676eeac6e81\"",
+        "bodyBytes": 0,
+        "contentLength": 0,
+        "events": [],
+        "savedFile": null,
+        "sha256": null,
+        "endedAt": 5828.447752
+      },
+      {
+        "group": "B",
+        "label": "B-07-A-edit-independence-304",
+        "at": "2026-12-08T16:09:44.487Z",
+        "waitMs": 4180.08,
+        "durationMs": 1.13,
+        "status": 304,
+        "conditional": true,
+        "requestEtag": "\"c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0\"",
+        "responseEtag": "\"c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0\"",
+        "bodyBytes": 0,
+        "contentLength": 0,
+        "events": [],
+        "savedFile": null,
+        "sha256": null,
+        "endedAt": 5829.610169
+      },
+      {
+        "group": "B",
+        "label": "B-08-full-after-A-edit",
+        "at": "2026-12-08T16:09:44.489Z",
+        "waitMs": 0.03,
+        "durationMs": 0.74,
+        "status": 200,
+        "conditional": false,
+        "requestEtag": "\"c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0\"",
+        "responseEtag": "\"c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0\"",
+        "bodyBytes": 1654,
+        "contentLength": 1654,
+        "events": [
+          {
+            "uid": "2026-11-22.opening@festival.local",
+            "sequence": 4,
+            "status": "CONFIRMED",
+            "start": "20261122T003000Z",
+            "end": "20261122T011000Z",
+            "summary": "开场与规则介绍",
+            "location": "竞赛大厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 4"
+          },
+          {
+            "uid": "2026-11-22.curator@festival.local",
+            "sequence": 4,
+            "status": "CONFIRMED",
+            "start": "20261122T011500Z",
+            "end": "20261122T014200Z",
+            "summary": "交流展导览",
+            "location": "交流展厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": "travel",
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 4 · 最近变更：为配合直播临时改回交流展厅并提前 · 当前步行核对：travel"
+          },
+          {
+            "uid": "2026-11-22.patterns@festival.local",
+            "sequence": 4,
+            "status": "CANCELLED",
+            "start": "20261122T032500Z",
+            "end": "20261122T041000Z",
+            "summary": "传统纹样分享",
+            "location": "交流展厅",
+            "state": "cancelled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程 · 版本 4 · 该场次已由场务取消：传统纹样分享因展品检修，本场取消"
+          }
+        ],
+        "savedFile": "ics/B-08-full-after-A-edit.ics",
+        "sha256": "c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0",
+        "endedAt": 5830.493544
+      },
+      {
+        "group": "A",
+        "label": "A-08-page-closed-v5",
+        "at": "2026-12-08T16:09:47.680Z",
+        "waitMs": 3193.05,
+        "durationMs": 1.59,
+        "status": 200,
+        "conditional": true,
+        "requestEtag": "\"47cec6e7e656b2a84a082d08a6a7d2fe58e59c9baeac0742b8417676eeac6e81\"",
+        "responseEtag": "\"1feb7c7e157635652ae6b655873694e3b667912a0cb542dcb6e69108a4976a0b\"",
+        "bodyBytes": 1341,
+        "contentLength": 1341,
+        "events": [
+          {
+            "uid": "2026-11-22.curator@festival.local",
+            "sequence": 5,
+            "status": "CANCELLED",
+            "start": "20261122T011500Z",
+            "end": "20261122T014200Z",
+            "summary": "交流展导览",
+            "location": "交流展厅",
+            "state": "cancelled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程 · 版本 5 · 该场次已由场务取消：主讲嘉宾临时缺席，专家复盘安排调整"
+          },
+          {
+            "uid": "2026-11-22.opening@festival.local",
+            "sequence": 24007,
+            "status": "CANCELLED",
+            "start": "20261122T003000Z",
+            "end": "20261122T011000Z",
+            "summary": "开场与规则介绍",
+            "location": "竞赛大厅",
+            "state": "withdrawn",
+            "withdrawn": "user-removed",
+            "issue": null,
+            "description": "你已将「开场与规则介绍」移出订阅「一组·改期仍可赶到」，本订阅中的旧提醒随之撤回；赛事本身是否举行以赛程页面为准。移出时间 2026-12-08T16:09:43.443Z"
+          }
+        ],
+        "savedFile": "ics/A-08-page-closed-v5.ics",
+        "sha256": "1feb7c7e157635652ae6b655873694e3b667912a0cb542dcb6e69108a4976a0b",
+        "endedAt": 9023.186629
+      },
+      {
+        "group": "B",
+        "label": "B-09-page-closed-v5",
+        "at": "2026-12-08T16:09:47.683Z",
+        "waitMs": 3193.55,
+        "durationMs": 0.67,
+        "status": 200,
+        "conditional": true,
+        "requestEtag": "\"c243430bf7c427d55a0a3aea5da42ec9a34cc6030c8f31781471f0fd404c0bc0\"",
+        "responseEtag": "\"e2815037dd92f6cb0431e0d85fffa10c7238761b1baacf369f8793e39929e4e8\"",
+        "bodyBytes": 1580,
+        "contentLength": 1580,
+        "events": [
+          {
+            "uid": "2026-11-22.opening@festival.local",
+            "sequence": 5,
+            "status": "CONFIRMED",
+            "start": "20261122T003000Z",
+            "end": "20261122T011000Z",
+            "summary": "开场与规则介绍",
+            "location": "竞赛大厅",
+            "state": "scheduled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程订阅「二组·改期冲突伴随取消」 · 赛程版本 5"
+          },
+          {
+            "uid": "2026-11-22.curator@festival.local",
+            "sequence": 5,
+            "status": "CANCELLED",
+            "start": "20261122T011500Z",
+            "end": "20261122T014200Z",
+            "summary": "交流展导览",
+            "location": "交流展厅",
+            "state": "cancelled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程 · 版本 5 · 该场次已由场务取消：主讲嘉宾临时缺席，专家复盘安排调整"
+          },
+          {
+            "uid": "2026-11-22.patterns@festival.local",
+            "sequence": 5,
+            "status": "CANCELLED",
+            "start": "20261122T032500Z",
+            "end": "20261122T041000Z",
+            "summary": "传统纹样分享",
+            "location": "交流展厅",
+            "state": "cancelled",
+            "withdrawn": null,
+            "issue": null,
+            "description": "本地演示赛程 · 版本 5 · 该场次已由场务取消：传统纹样分享因展品检修，本场取消"
+          }
+        ],
+        "savedFile": "ics/B-09-page-closed-v5.ics",
+        "sha256": "e2815037dd92f6cb0431e0d85fffa10c7238761b1baacf369f8793e39929e4e8",
+        "endedAt": 9024.803045
+      }
+    ],
+    "summary": {
+      "refreshes": 17,
+      "fullFetches": 11,
+      "notModified": 6,
+      "totalBodyBytes": 15690,
+      "maxDurationMs": 7.52
+    }
+  },
+  "exportChecks": [
+    {
+      "name": "过期版本导出",
+      "request": "POST /api/calendar version=2",
+      "status": 409,
+      "detail": "请按最新赛程重新确认计划"
+    },
+    {
+      "name": "冲突计划导出",
+      "request": "POST /api/calendar v3 三场均选",
+      "status": 422,
+      "detail": "有场次无法赶到，调整后再导出"
+    },
+    {
+      "name": "当前可行计划导出",
+      "request": "POST /api/calendar v3 仅 patterns",
+      "status": 200,
+      "detail": "VEVENT 1 个, SEQUENCE:3=true"
+    }
+  ],
+  "independence": [
+    "A（914b8c75）PATCH 移除 opening 后地址 `/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics` 不变，rev 1→2。",
+    "同一时刻 B（d86ba101）用旧 ETag 条件刷新得到 304/0 字节，全量 ICS 哈希与 v4 完全相同。",
+    "页面中 A 的 opening 归入“你已移出本订阅”，B 的 patterns 归入“赛事取消”，两类变化分别展示。",
+    "观众页面关闭后，经 HTTP 发布 v5（curator 取消）；日历客户端轮询 A/B 地址均取得 200 新内容，证明订阅更新不依赖网页。",
+    "重开浏览器页面并刷新后，订阅面板凭本机保存的组 id 重新拉取状态，两组均显示 v5；刷新不丢失订阅地址。"
+  ],
+  "assertions": [
+    {
+      "name": "只看日程首页时仅加载入口脚本",
+      "ok": true,
+      "detail": "[\"/chunks/dashboard-342a9b15.js\"]"
+    },
+    {
+      "name": "首页不加载订阅编辑块",
+      "ok": true,
+      "detail": "[\"/chunks/dashboard-342a9b15.js\"]"
+    },
+    {
+      "name": "首页也不加载计划/场务功能块",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "点击订阅后才加载 subscriptions 功能块",
+      "ok": true,
+      "detail": "subscriptions-9b79bdac.js"
+    },
+    {
+      "name": "两组订阅获得不同的稳定 id",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 卡片显示 2 场",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B 卡片显示 3 场",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "两组初始均可行",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 初始日历含 2 个 VEVENT",
+      "ok": true,
+      "detail": "[\"2026-11-22.opening@festival.local\",\"2026-11-22.curator@festival.local\"]"
+    },
+    {
+      "name": "B 初始日历含 3 个 VEVENT",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "初始 UID 跟随场次身份",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "无变化的 A 刷新返回 304 且不传日历体",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "无变化的 B 刷新返回 304 且不传日历体",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 改期刷新为 200 且内容变化",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "改期换馆后仍是同一 UID",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "同一日历条目更新为新时间 09:40–10:22（UTC 01:40–02:22）",
+      "ok": true,
+      "detail": "{\"uid\":\"2026-11-22.curator@festival.local\",\"sequence\":2,\"status\":\"CONFIRMED\",\"start\":\"20261122T014000Z\",\"end\":\"20261122T022200Z\",\"summary\":\"交流展导览\",\"location\":\"演示庭院\",\"state\":\"scheduled\",\"withdrawn\":null,\"issue\":null,\"description\":\"本地演示赛程订阅「一组·改期仍可赶到」 · 赛程版本 2 · 最近变更：交流展导览移至演示庭院并推迟开场\"}"
+    },
+    {
+      "name": "同一日历条目更新为新场馆：演示庭院",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "SEQUENCE 随版本抬到 2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "未变更场次保持原时间场馆",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 改期后步行仍可行（hall→court 8 分钟，间隔 30）",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "页面 A 卡片标记可行",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 再次条件刷新 304",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B 同步收到 curator 换馆",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "页面 B 卡片显示步行冲突明细",
+      "ok": true,
+      "detail": "步行冲突\n交流展导览 · 09:15–09:42 · 交流展厅\n\n当前预留 5 分钟，两场之间步行需要 14 分钟；订阅已按新时间更新，可据此调整。"
+    },
+    {
+      "name": "冲突时订阅仍输出真实新时间（不报错、不省条目）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B 核对状态为不可行且失败码 travel（gap5/required14）",
+      "ok": true,
+      "detail": "[{\"id\":\"curator\",\"previous\":\"opening\",\"code\":\"travel\",\"gap\":5,\"required\":14}]"
+    },
+    {
+      "name": "旧规则：赛程版本过期的导出返回 409",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "旧规则：步行冲突的可行计划导出仍返回 422",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "旧规则：当前版本且可行的导出仍成功",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "共享场次使 A 同时进入冲突，但 A 订阅照常输出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "页面 B 把 patterns 明确标为赛事取消并显示缘由",
+      "ok": true,
+      "detail": "赛事取消\n传统纹样分享 · 11:25–12:10 · 交流展厅\n\n赛事取消缘由：传统纹样分享因展品检修，本场取消"
+    },
+    {
+      "name": "冲突条目在取消后仍保留在 B 卡片",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "取消场次没有被省掉，而是同 UID 下发 CANCELLED",
+      "ok": true,
+      "detail": "{\"uid\":\"2026-11-22.patterns@festival.local\",\"sequence\":4,\"status\":\"CANCELLED\",\"start\":\"20261122T032500Z\",\"end\":\"20261122T041000Z\",\"summary\":\"传统纹样分享\",\"location\":\"交流展厅\",\"state\":\"cancelled\",\"withdrawn\":null,\"issue\":null,\"description\":\"本地演示赛程 · 版本 4 · 该场次已由场务取消：传统纹样分享因展品检修，本场取消\"}"
+    },
+    {
+      "name": "取消伴随冲突时，改期条目仍是真实的新状态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B 核对同时记录 1 取消 + 1 冲突",
+      "ok": true,
+      "detail": "{\"selected\":3,\"scheduled\":2,\"cancelled\":1,\"conflicts\":1,\"removed\":0}"
+    },
+    {
+      "name": "B 无新变化条件刷新 304",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "修改 A 的选项后订阅地址保持可用且不变",
+      "ok": true,
+      "detail": "http://127.0.0.1:44035/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics vs http://127.0.0.1:44035/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics"
+    },
+    {
+      "name": "A 卡片版本号 rev 升到 2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 选项变化后条件刷新拿到新日历（非 304）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "用户移出的场次以用户撤回墓碑（CANCELLED + user-removed）出现在同一地址",
+      "ok": true,
+      "detail": "{\"uid\":\"2026-11-22.opening@festival.local\",\"sequence\":24006,\"status\":\"CANCELLED\",\"start\":\"20261122T003000Z\",\"end\":\"20261122T011000Z\",\"summary\":\"开场与规则介绍\",\"location\":\"竞赛大厅\",\"state\":\"withdrawn\",\"withdrawn\":\"user-removed\",\"issue\":null,\"description\":\"你已将「开场与规则介绍」移出订阅「一组·改期仍可赶到」，本订阅中的旧提醒随之撤回；赛事本身是否举行以赛程页面为准。移出时间 2026-12-08T16:09:43.443Z\"}"
+    },
+    {
+      "name": "A 保留的 curator 仍在日历中",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 保存后再次条件刷新 304",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 调整选择时 B 的条件刷新仍为 304（一组调整不影响另一组）",
+      "ok": true,
+      "detail": "{\"status\":304,\"bytes\":0}"
+    },
+    {
+      "name": "B 全量内容与 A 调整前逐字节一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 卡片“已移出”区列出 opening",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 移出条目文案标明是用户移出而非赛事取消",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 活跃场次列表不再含 opening",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A 编辑器中 opening 复选框已取消、curator 仍勾选",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B 没有用户移出条目",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B 的 patterns 徽章为“赛事取消”，与 A 的“已移出”视觉区分",
+      "ok": true,
+      "detail": "赛事取消"
+    },
+    {
+      "name": "关页后场务变更 v5 发布成功",
+      "ok": true,
+      "detail": "{\"version\":5,\"session\":{\"id\":\"curator\",\"title\":\"交流展导览\",\"kind\":\"exhibit\",\"stage\":\"gallery\",\"start\":555,\"end\":582,\"size\":45,\"state\":\"cancelled\",\"reason\":\"主讲嘉宾临时缺席，专家复盘安排调整\"},\"previous\":{\"id\":\"curator\",\"title\":\"交流展导览\",\"kind\":\"exhibit\",\"stage\":\"gallery\",\"start\":555,\"end\":582,\"size\":45,\"state\":\"scheduled\",\"reason\":\"为配合直播临时改回交流展厅并提前\"}}"
+    },
+    {
+      "name": "观众页面关闭期间 A 订阅仍更新：curator 同 UID 变为 CANCELLED(v5)",
+      "ok": true,
+      "detail": "{\"uid\":\"2026-11-22.curator@festival.local\",\"sequence\":5,\"status\":\"CANCELLED\",\"start\":\"20261122T011500Z\",\"end\":\"20261122T014200Z\",\"summary\":\"交流展导览\",\"location\":\"交流展厅\",\"state\":\"cancelled\",\"withdrawn\":null,\"issue\":null,\"description\":\"本地演示赛程 · 版本 5 · 该场次已由场务取消：主讲嘉宾临时缺席，专家复盘安排调整\"}"
+    },
+    {
+      "name": "A 中用户移出的 opening 墓碑仍保留",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "观众页面关闭期间 B 订阅同样更新 curator 取消",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B 的 patterns 取消条目仍在（未被省掉）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "重开页面后两组订阅从本机列表恢复并核对到 v5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "重开后 A 显示 curator 赛事取消、opening 已移出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "重开后 B 显示 curator 与 patterns 两场取消",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "icsFiles": [
+    "ics/A-01-initial-v1.ics",
+    "ics/B-01-initial-v1.ics",
+    "ics/A-03-reachable-move-v2.ics",
+    "ics/B-03-v2-shared-move.ics",
+    "ics/B-04-conflict-v3.ics",
+    "ics/A-05-v3-shared-conflict.ics",
+    "ics/B-05-conflict-plus-cancel-v4.ics",
+    "ics/A-06-remove-opening-user.ics",
+    "ics/B-08-full-after-A-edit.ics",
+    "ics/A-08-page-closed-v5.ics",
+    "ics/B-09-page-closed-v5.ics"
+  ],
+  "serverRequests": [
+    {
+      "path": "/api/subscriptions",
+      "method": "POST",
+      "status": 201,
+      "bytes": 792
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+      "method": "GET",
+      "status": 200,
+      "bytes": 792
+    },
+    {
+      "path": "/api/subscriptions",
+      "method": "POST",
+      "status": 201,
+      "bytes": 985
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+      "method": "GET",
+      "status": 200,
+      "bytes": 792
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+      "method": "GET",
+      "status": 200,
+      "bytes": 985
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1102
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08/ics",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1468
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics",
+      "method": "GET",
+      "status": 304,
+      "bytes": 0
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08/ics",
+      "method": "GET",
+      "status": 304,
+      "bytes": 0
+    },
+    {
+      "path": "/api/change",
+      "method": "POST",
+      "status": 200,
+      "bytes": 364
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+      "method": "GET",
+      "status": 200,
+      "bytes": 838
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1031
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1172
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+      "method": "GET",
+      "status": 200,
+      "bytes": 838
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics",
+      "method": "GET",
+      "status": 304,
+      "bytes": 0
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08/ics",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1538
+    },
+    {
+      "path": "/api/change",
+      "method": "POST",
+      "status": 200,
+      "bytes": 412
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+      "method": "GET",
+      "status": 200,
+      "bytes": 987
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1180
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08/ics",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1600
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1180
+    },
+    {
+      "path": "/api/calendar",
+      "method": "POST",
+      "status": 409,
+      "bytes": 48
+    },
+    {
+      "path": "/api/calendar",
+      "method": "POST",
+      "status": 422,
+      "bytes": 54
+    },
+    {
+      "path": "/api/calendar",
+      "method": "POST",
+      "status": 200,
+      "bytes": 378
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1234
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+      "method": "GET",
+      "status": 200,
+      "bytes": 987
+    },
+    {
+      "path": "/api/change",
+      "method": "POST",
+      "status": 200,
+      "bytes": 374
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+      "method": "GET",
+      "status": 200,
+      "bytes": 987
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1297
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08/ics",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1654
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1297
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08/ics",
+      "method": "GET",
+      "status": 304,
+      "bytes": 0
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+      "method": "PATCH",
+      "status": 200,
+      "bytes": 809
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+      "method": "GET",
+      "status": 200,
+      "bytes": 809
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1297
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1347
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics",
+      "method": "GET",
+      "status": 304,
+      "bytes": 0
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08/ics",
+      "method": "GET",
+      "status": 304,
+      "bytes": 0
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08/ics",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1654
+    },
+    {
+      "path": "/api/change",
+      "method": "POST",
+      "status": 200,
+      "bytes": 417
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe/ics",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1341
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08/ics",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1580
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+      "method": "GET",
+      "status": 200,
+      "bytes": 879
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1220
+    },
+    {
+      "path": "/api/subscriptions/914b8c757ee247f9b88970eea5fe79fe",
+      "method": "GET",
+      "status": 200,
+      "bytes": 879
+    },
+    {
+      "path": "/api/subscriptions/d86ba101f2e24283b95d922eeabc1a08",
+      "method": "GET",
+      "status": 200,
+      "bytes": 1220
+    }
+  ],
+  "error": null,
+  "screenshots": [
+    {
+      "file": "screenshots/01-two-groups-created.png",
+      "label": "两组订阅创建后：固定地址、状态与勾选编辑器"
+    },
+    {
+      "file": "screenshots/02-b-conflict-plus-cancel-v4.png",
+      "label": "v4 后 B 组同时显示步行冲突与赛事取消"
+    },
+    {
+      "file": "screenshots/03-removed-vs-cancelled.png",
+      "label": "A 组“你已移出”与 B 组“赛事取消”两类变化同屏区分"
+    },
+    {
+      "file": "screenshots/04-reopened-after-reload-v5.png",
+      "label": "重开并刷新页面后，两组订阅从本机恢复并核对到 v5"
+    }
+  ],
+  "pageClosedAt": "2026-12-08T16:09:47.678Z"
+}
