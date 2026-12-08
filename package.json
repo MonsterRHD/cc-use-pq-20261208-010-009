@@ -1,0 +1,14 @@
+{
+  "name": "stitch-festival-board",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": "22.23.4"},
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "build": "node festival.js build",
+    "start": "node festival.js serve",
+    "acceptance": "node festival.js accept"
+  },
+  "dependencies": {"playwright-core": "1.56.0", "rollup": "3.29.5"}
+}
